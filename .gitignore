@@ -1,0 +1,7 @@
+.idea/
+node_modules/
+uploads
+logs/
+*.db
+static/files
+.vscode
